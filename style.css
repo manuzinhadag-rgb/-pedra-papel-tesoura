@@ -1,0 +1,118 @@
+/* Define o estilo geral da página */
+body {
+    /* Define a fonte */
+    font-family: Arial, sans-serif;
+
+    /* Define a cor de fundo */
+    background-color: #f2f2f2;
+
+    /* Utiliza Flexbox */
+    display: flex;
+
+    /* Centraliza horizontalmente */
+    justify-content: center;
+
+    /* Centraliza verticalmente */
+    align-items: center;
+
+    /* Ocupa toda a altura da tela */
+    height: 100vh;
+}
+
+
+/* Área principal do jogo */
+.jogo {
+    /* Cor de fundo */
+    background-color: white;
+
+    /* Espaçamento interno */
+    padding: 30px;
+
+    /* Arredonda os cantos */
+    border-radius: 10px;
+
+    /* Centraliza o conteúdo */
+    text-align: center;
+
+    /* Largura */
+    width: 400px;
+
+    /* Cria uma sombra */
+    box-shadow: 0 0 10px #ccc;
+}
+/* Área dos botões */
+.botoes {
+
+    /* Utiliza Flexbox */
+    display: flex;
+
+    /* Centraliza os botões */
+    justify-content: center;
+
+    /* Espaço entre os botões */
+    gap: 10px;
+
+    /* Espaçamento externo */
+    margin: 20px 0;
+
+}
+/* Estilo dos botões */
+button {
+
+    /* Espaçamento interno */
+    padding: 12px;
+
+    /* Remove a borda */
+    border: none;
+
+    /* Arredonda os cantos */
+    border-radius: 5px;
+
+    /* Mostra a mãozinha ao passar o mouse */
+    cursor: pointer;
+
+    /* Cor do botão */
+    background-color: #333;
+
+    /* Cor do texto */
+    color: white;
+
+}
+
+/* Quando o mouse passar sobre o botão */
+button:hover {
+
+    /* Altera a cor */
+    background-color: #555;
+
+}
+/* Área do resultado */
+.resultado {
+
+    /* Espaçamento externo */
+    margin-top: 20px;
+
+    /* Espaçamento interno */
+    padding: 15px;
+
+    /* Cor de fundo */
+    background-color: #eee;
+
+    /* Arredonda os cantos */
+    border-radius: 5px;
+
+}
+
+/* Área do placar */
+.placar {
+
+    /* Espaçamento externo */
+    margin-top: 20px;
+
+    /* Cria uma linha na parte superior */
+    border-top: 1px solid #ddd;
+
+    /* Espaçamento interno */
+    padding-top: 15px;
+
+}
